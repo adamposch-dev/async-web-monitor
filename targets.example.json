@@ -1,0 +1,10 @@
+[
+  {
+    "id": "hacker-news-frontpage",
+    "url": "https://news.ycombinator.com/",
+    "item_selector": ".athing",
+    "title_selector": ".titleline > a",
+    "link_selector": ".titleline > a",
+    "limit": 15
+  }
+]

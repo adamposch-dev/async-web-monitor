@@ -1,0 +1,11 @@
+services:
+  web-monitor:
+    build: .
+    container_name: async-web-monitor
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./output:/app/output
+      - ./targets.example.json:/app/targets.example.json:ro
